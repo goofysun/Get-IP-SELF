@@ -1,4 +1,4 @@
-#Last update: Fri Dec 11 09:39:04 UTC 2026
+#Last update: Sat Dec 12 02:52:50 UTC 2026
 /ip firewall address-list remove [/ip firewall address-list find list=gfw]
 /ip firewall address-list
 :do { add address=4.151.71.176/28 list=gfw} on-error={}
@@ -15,7 +15,6 @@
 :do { add address=4.201.52.48/28 list=gfw} on-error={}
 :do { add address=4.201.58.144/28 list=gfw} on-error={}
 :do { add address=4.201.67.32/28 list=gfw} on-error={}
-:do { add address=4.201.67.144/28 list=gfw} on-error={}
 :do { add address=4.201.102.32/27 list=gfw} on-error={}
 :do { add address=4.201.102.96/28 list=gfw} on-error={}
 :do { add address=4.201.232.64/28 list=gfw} on-error={}
@@ -120,7 +119,7 @@
 :do { add address=20.189.206.112/28 list=gfw} on-error={}
 :do { add address=20.192.5.176/28 list=gfw} on-error={}
 :do { add address=20.194.1.0/28 list=gfw} on-error={}
-:do { add address=20.195.206.224/27 list=gfw} on-error={}
+:do { add address=20.195.206.224/28 list=gfw} on-error={}
 :do { add address=20.196.92.176/28 list=gfw} on-error={}
 :do { add address=20.196.213.160/28 list=gfw} on-error={}
 :do { add address=20.197.251.144/28 list=gfw} on-error={}
