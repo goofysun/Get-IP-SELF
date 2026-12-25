@@ -1,4 +1,4 @@
-#Last update: Thu Dec 24 23:43:21 UTC 2026
+#Last update: Fri Dec 25 03:25:56 UTC 2026
 /ip firewall address-list remove [/ip firewall address-list find list=gfw]
 /ip firewall address-list
 :do { add address=4.151.71.176/28 list=gfw} on-error={}
